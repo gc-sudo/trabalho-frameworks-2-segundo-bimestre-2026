@@ -1,0 +1,62 @@
+[
+    {
+        "id": 1,
+        "nome" : "pomada toque seco",
+        "preco" : 25.00,
+        "descricao" : "Pomada para cabelo oleoso, toque seco e efeito matte."
+    },
+    {
+        "id": 2,
+        "nome" : "hidratante facial",
+        "preco" : 30.00,
+        "descricao" : "Hidratante facial para todos os tipos de pele, com efeito calmante."
+    },
+    {
+        "id": 3,
+        "nome" : "pomada para barba",
+        "preco" : 40.00,
+        "descricao" : "Pomada para barba, com efeito duradouro e textura controlada."
+    },
+    {
+        "id": 4,
+        "nome" : "minoxidil ",
+        "preco" : 110.00,
+        "descricao" : "Minoxidil para queda de cabelo, com efeito estimulante."
+    },
+    {
+        "id": 5,
+        "nome" : "shaver",
+        "preco" : 150.00,
+        "descricao" : "Maquininha de cortar cabelo, com lâminas afiadas e motor potente."
+    },
+    {
+        "id": 6,
+        "nome" : "lamina",
+        "preco" : 20.00,
+        "descricao" : "Lâmina de reposição para shaver, com corte preciso."
+    },
+    {
+        "id": 7,
+        "nome" : "maquininha keimei",
+        "preco" : 150.00,
+        "descricao" : "Maquininha de cortar cabelo profissional, com motor potente e lâminas de alta qualidade."
+    },
+    {
+        "id": 8,
+        "nome" : "maquininha philco",
+        "preco" : 120.00,
+        "descricao" : "Maquininha de cortar cabelo com design moderno e lâminas afiadas."
+    },
+    {
+        "id": 9,
+        "nome" : "gel fixador",
+        "preco" : 35.00,
+        "descricao" : "Gel fixador para cabelo, com efeito duradouro e brilho natural."
+    },
+    {
+        "id": 10,
+        "nome" : "navalha profissional",
+        "preco" : 80.00,
+        "descricao" : "Navalha profissional para barbear, com lâmina afiada e cabo ergonômico."
+    }
+]
